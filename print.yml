@@ -1,0 +1,11 @@
+name: Print Message
+
+.on:
+     push:
+
+jobs:
+     say_hello: 
+     runs-on: ubuntu- latest
+
+     Steps:
+     - name: Print a Messagerun: Echo Hello! A push detect in repo"
